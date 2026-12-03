@@ -44,6 +44,13 @@ ollama create typhoon25-4b-chatml -f Modelfile.typhoon4b
 ```
 จากนั้นเปิดเบราว์เซอร์ที่ `http://127.0.0.1:8000` (หรือใช้ `CRAG_LLM_MODE=mock` เพื่อทดสอบ UI/HITL โดยไม่ต้องรอโมเดล)
 
+## ตัวอย่างหน้าจอการใช้งาน (Web UI Screenshots)
+
+1. **หน้าพนักงานถาม-ตอบ + Live LangGraph Trace & Citations** (`typhoon25-4b-chatml`):
+   ![Employee Policy Chat & Live LangGraph Trace](docs/screenshots/chat-trace.png)
+2. **หน้า HR / Legal Review Console (Persistent SQLite HITL)**:
+   ![HR / Legal Review Console (Persistent HITL)](docs/screenshots/hr-console.png)
+
 ### รันการประเมินเปรียบเทียบ Naive RAG vs. CRAG
 ```powershell
 .\.venv\Scripts\python.exe -u eval_crag.py --split holdout --compare --model typhoon25-4b-chatml
